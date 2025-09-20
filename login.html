@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Form</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+        * {
+            font-family: 'Inter', sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 300;
+            font-style: normal;
+        }
+
+        form {
+            max-width: 400px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #fff0f6; 
+            border-radius: 8px;
+            box-shadow: 0 4px 8px #f8cdd6;
+        }
+
+        label {
+            display: block;
+            font-size: 16px;
+            color: #8b3f72;
+            font-weight: 600;
+        }
+
+        input {
+            padding: 10px;
+            font-size: 16px;
+            border: 2px solid #d7a6c1; 
+            border-radius: 4px;
+            transition:
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+        }
+
+        fieldset {
+            border: 2px solid #d97fbf; 
+            padding: 20px;
+            border-radius: 8px;
+            background-color: #faf0fc; 
+            box-shadow: 0 2px 4px rgba(217, 127, 191, 0.3);
+            margin-bottom: 20px;
+        }
+
+        legend {
+            font-size: 18px;
+            font-weight: bold;
+            color: #b05594; 
+            padding: 0 10px;
+            background-color: #fff0f6;
+            border-radius: 5px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"] {
+            width: calc(100% - 20px);
+            border-color: #d7a6c1;
+        }
+
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        input[type="password"]:focus {
+            border-color: #bf5594;
+            box-shadow: 0 0 5px hsla(320, 60%, 70%, 0.6);
+            outline: none;
+        }
+
+        button {
+            display: inline-block;
+            width: 100%;
+            padding: 12px 20px;
+            font-size: 16px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: white;
+            background: linear-gradient(135deg, #d97fbf, #b05594);
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(176, 85, 148, 0.4);
+        }
+
+        button:hover {
+            background: linear-gradient(135deg, #b05594, #8b3f72);
+            box-shadow: 0 6px 10px rgba(139, 63, 114, 0.5);
+        }
+
+        button:focus {
+            outline: none;
+            box-shadow: 0 0 8px rgba(176, 85, 148, 0.7);
+        }
+    </style>
+</head>
+<body>
+    <header></header>
+    <main>
+        <form action="" id="form">
+            <fieldset>
+                <legend>Personal Information</legend>
+                <label for="name">First Name: </label><br />
+                <input type="text" id="name" name="name" required /><br />
+                <label for="surname">Surname: </label><br />
+                <input type="text" id="surname" name="surname" required /><br />
+                <label for="email">Gmail: </label><br />
+                <input type="email" id="email" name="email" required /><br />
+                <label for="password">Password: </label><br />
+                <input type="password" id="password" name="password" required /><br />
+                <label>
+                    <input type="checkbox" id="show-password" /> Show/Hide Password
+                </label>
+            </fieldset>
+            <br />
+            <button type="submit">Submit</button>
+        </form>
+    </main>
+    <footer></footer>
+
+    <script>
+        const passwordInput = document.getElementById('password');
+        const toggleCheckbox = document.getElementById('show-password');
+
+        toggleCheckbox.addEventListener('change', function () {
+            if (this.checked) {
+                passwordInput.type = 'text';
+            } else {
+                passwordInput.type = 'password';
+            }
+        });
+    </script>
+</body>
+</html>
+
+
+
